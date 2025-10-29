@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume Craft</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>RESUME CRAFT</h1>
+
+    <form id="resumeForm" class="form-grid">
+      <div class="col">
+        <label>Full Name:
+          <input type="text" id="name" placeholder="Your Name" required>
+        </label>
+
+        <label>Job Title:
+          <input type="text" id="title" placeholder="Job name">
+        </label>
+
+        <label>Email:
+          <input type="email" id="email" placeholder="Email" required>
+        </label>
+
+        <label>Phone:
+          <input type="tel" id="phone" placeholder="Your Phone no" required>
+        </label>
+
+        <label>Address:
+          <input type="text" id="address" placeholder="City,Country">
+        </label>
+
+        <label>LinkedIn / Website:
+          <input type="text" id="website" placeholder="your linkdin id">
+        </label>
+
+        <label>Upload Photo:
+          <input type="file" id="photo" accept="image/*">
+        </label>
+
+        <label>Education (one per line):
+          <textarea id="education" rows="3" placeholder="Course,Academic year&#10;XYZ University"></textarea>
+        </label>
+
+        <label>Skills (comma separated):
+          <textarea id="skills" rows="3" placeholder="your skills"></textarea>
+        </label>
+
+        <label>Languages (comma separated):
+          <input type="text" id="languages" placeholder="language known">
+        </label>
+      </div>
+
+      <div class="col">
+        <label>Profile / Summary:
+          <textarea id="profile" rows="4" placeholder="Brief professional summary..."></textarea>
+        </label>
+
+        <label>Work Experience (use bullets or line breaks):
+          <textarea id="experience" rows="8" placeholder="your experience and work year&#10;- Led campaigns..."></textarea>
+        </label>
+            <div class="controls">
+          <button type="button" onclick="generateResume()">Generate Resume</button>
+          <button type="button" onclick="downloadPDF()">Download PDF</button>
+        </div>
+      </div>
+    </form>
+
+    <!-- resume preview container -->
+    <section id="resumeOutput" class="resume"></section>
+  </main>
+
+  <!-- html2pdf library (for PDF download) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
